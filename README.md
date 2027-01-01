@@ -72,6 +72,13 @@ I ship **production agentic AI systems** — on-prem stacks, multi-agent orchest
 ### 📊 GitHub Stats
 
 <div align="center">
+  <a target="_blank" href="https://git-wrapped.com/profiles/rjarman">
+    <img src="assets/github-wrapped-2026.png" width="600" alt="My 2026 GitHub Wrapped: 7,022 contributions" />
+  </a>
+</div>
+<br />
+
+<div align="center">
   <a target="_blank" href="https://rafsunjanyarman.com">
     <img src="https://stats.rafsunjanyarman.com/api/v1?username=rjarman&count_private=true&show_icons=true&theme=dracula&custom_title=Github%20Stats%20(last%201%20year)&show=reviews,prs_merged,prs_merged_percentage" />
   </a>
